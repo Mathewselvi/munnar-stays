@@ -1,0 +1,89 @@
+/* CSS Module shared by Login.jsx and Register.jsx */
+
+/* Flexbox: centre the card horizontally */
+.wrap {
+  display: flex;
+  justify-content: center;
+}
+
+/* Grid: photo on the left, form on the right (two equal fr columns) */
+.card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: 100%;
+  max-width: 58rem;
+  overflow: hidden;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-hover);
+}
+
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 62% center; /* keep the tea rows in view */
+}
+
+.formSide {
+  padding: 3rem 2.75rem 2.5rem;
+}
+
+.title {
+  font-size: 2.125rem;
+  font-weight: 700;
+}
+
+.lead {
+  margin: 0.5rem 0 2rem;
+  color: var(--text-muted);
+}
+
+.switch {
+  margin-top: 1.75rem;
+  font-size: 0.9375rem;
+}
+
+/* the demo login hint, small and quiet */
+.demo {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  font-size: 0.75rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+  border-top: 1px solid var(--divider);
+}
+
+/* Laptop: 769px - 1024px */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .formSide {
+    padding: 2.5rem 2rem 2rem;
+  }
+}
+
+/* Tablet and mobile (up to 768px): one column, the photo is hidden */
+@media (max-width: 768px) {
+  .card {
+    grid-template-columns: 1fr;
+    max-width: 30rem;
+  }
+  .photo {
+    display: none;
+  }
+}
+
+/* Mobile: up to 480px - no card box, the form uses the whole width */
+@media (max-width: 480px) {
+  .card {
+    background-color: transparent;
+    border: 0;
+    box-shadow: none;
+  }
+  .formSide {
+    padding: 0.5rem 0 1rem;
+  }
+  .title {
+    font-size: 1.875rem;
+  }
+}

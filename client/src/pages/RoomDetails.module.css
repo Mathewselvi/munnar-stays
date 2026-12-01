@@ -1,0 +1,283 @@
+/* CSS Module for the Room Details page */
+
+/* ---------- Title + photo ---------- */
+
+/* name on the left, rating on the right, wraps on small screens */
+.titleBlock {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 0.75rem 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.name {
+  font-size: 2.75rem;
+  font-weight: 700;
+}
+
+.location {
+  margin-top: 0.5rem;
+  color: var(--text-muted);
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* large rounded photo across the full width */
+.photo {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  border-radius: var(--radius);
+}
+
+/* ---------- Two columns ---------- */
+
+/* Grid: two columns in fr units, info is wider than the booking form */
+.layout {
+  display: grid;
+  grid-template-columns: 7fr 5fr;
+  gap: 4rem;
+  margin-top: 3rem;
+}
+
+.subTitle {
+  margin-bottom: 0.875rem;
+  font-size: 1.375rem;
+}
+
+.description {
+  margin-bottom: 2.5rem;
+  font-size: 1.1875rem;
+  line-height: 1.6;
+}
+
+/* Flexbox + wrap: amenity pills flow onto new lines */
+.amenities {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+/* slightly bigger than the normal .pill from index.css */
+.amenity {
+  padding: 0.4rem 0.9rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text);
+}
+
+.note {
+  margin-top: 2.5rem;
+  padding-top: 1.25rem;
+  font-size: 0.9375rem;
+  color: var(--text-muted);
+  border-top: 1px solid var(--border);
+}
+
+/* display: none on wide screens, shown in the media query */
+.mobileBook {
+  display: none;
+  margin-top: 2rem;
+}
+
+/* ---------- Booking card (aside) ---------- */
+
+/* the aside stretches to the full row height, so the card inside can stick */
+.aside {
+  min-width: 0;
+}
+
+/* Position sticky: the booking card follows you while you read the room info */
+.bookingCard {
+  position: sticky;
+  top: 72px;
+  padding: 1.75rem;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-hover);
+}
+
+.price {
+  margin-bottom: 1.5rem;
+  font-size: 1.75rem;
+}
+
+.perNight {
+  font-size: 1rem;
+  font-weight: 400;
+  letter-spacing: 0;
+  color: var(--text-muted);
+}
+
+.couponRow {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.couponRow button {
+  flex: none;
+}
+
+.priceList {
+  margin-top: 1.5rem;
+  font-size: 0.9375rem;
+}
+
+.priceRow {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.75rem 0;
+}
+
+/* Adjacent sibling (+): a thin line between two price rows, not above the first */
+.priceRow + .priceRow {
+  border-top: 1px solid var(--border);
+}
+
+.discount {
+  color: var(--link);
+}
+
+.total {
+  font-size: 1.0625rem;
+  font-weight: 600;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+/* ---------- Reviews ---------- */
+
+.reviews {
+  margin-top: 5rem;
+  padding-top: 3rem;
+  border-top: 1px solid var(--border);
+}
+
+.reviewsTitle {
+  margin-bottom: 2rem;
+  font-size: 2rem;
+}
+
+/* Grid: form on the left, review list on the right */
+.reviewsLayout {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 4rem;
+  align-items: start;
+}
+
+.reviewForm {
+  padding: 1.5rem;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.review {
+  padding: 1.25rem 0;
+  border-bottom: 1px solid var(--divider);
+}
+
+.review:first-child {
+  padding-top: 0;
+}
+
+.reviewHead {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+}
+
+.reviewer {
+  font-size: 1.0625rem;
+  letter-spacing: 0;
+}
+
+.comment {
+  margin-top: 0.375rem;
+}
+
+/* ---------- Media queries ---------- */
+
+/* Desktop: 1025px - 1200px */
+@media (min-width: 1025px) and (max-width: 1200px) {
+  .name {
+    font-size: 2.5rem;
+  }
+  .photo {
+    height: 440px;
+  }
+}
+
+/* Laptop and smaller (up to 1024px): one column, form goes under the info */
+@media (max-width: 1024px) {
+  .layout {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+    margin-top: 2.25rem;
+  }
+  .mobileBook {
+    display: inline-block;
+  }
+  .bookingCard {
+    position: static;
+  }
+  .name {
+    font-size: 2.25rem;
+  }
+  .photo {
+    height: 420px;
+  }
+}
+
+/* Tablet: 481px - 768px */
+@media (min-width: 481px) and (max-width: 768px) {
+  .photo {
+    height: 340px;
+  }
+  .reviewsLayout {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+
+/* Mobile: up to 480px */
+@media (max-width: 480px) {
+  .name {
+    font-size: 1.875rem;
+  }
+  .photo {
+    height: 240px;
+  }
+  .description {
+    font-size: 1.0625rem;
+  }
+  .bookingCard {
+    padding: 1.25rem;
+  }
+  .reviews {
+    margin-top: 3.5rem;
+    padding-top: 2.5rem;
+  }
+  .reviewsTitle {
+    font-size: 1.625rem;
+  }
+  .reviewsLayout {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}

@@ -1,0 +1,532 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin",
+      "email": "admin@munnarstays.com",
+      "password": "admin123",
+      "phone": "9000000000",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "name": "Test User",
+      "email": "user@test.com",
+      "password": "user123",
+      "phone": "9111111111",
+      "role": "user"
+    }
+  ],
+  "rooms": [
+    {
+      "id": 1,
+      "name": "Mist Valley Deluxe Room",
+      "type": "Room",
+      "location": "Pothamedu, Munnar",
+      "price": 4500,
+      "maxGuests": 2,
+      "rating": 4.6,
+      "image": "/images/stays/mist-valley-room.jpg",
+      "amenities": [
+        "Mountain View",
+        "Free WiFi",
+        "Breakfast",
+        "Hot Water"
+      ],
+      "description": "A cosy deluxe room with a private balcony facing the misty valley. Perfect for couples looking for a quiet stay.",
+      "available": true
+    },
+    {
+      "id": 2,
+      "name": "Tea Garden Wooden Hut",
+      "type": "Hut",
+      "location": "Chithirapuram, Munnar",
+      "price": 3200,
+      "maxGuests": 2,
+      "rating": 4.4,
+      "image": "/images/stays/tea-garden-hut.jpg",
+      "amenities": [
+        "Tea Estate View",
+        "Campfire",
+        "Breakfast"
+      ],
+      "description": "A rustic wooden hut in the middle of a tea estate. Wake up to birds and fresh mountain air.",
+      "available": true
+    },
+    {
+      "id": 3,
+      "name": "Skyline Pool Villa",
+      "type": "Villa",
+      "location": "Ottamaram, Munnar",
+      "price": 12500,
+      "maxGuests": 6,
+      "rating": 4.9,
+      "image": "/images/stays/skyline-pool-villa.jpg",
+      "amenities": [
+        "Infinity Pool",
+        "Mountain View",
+        "Kitchen",
+        "Free WiFi",
+        "Parking"
+      ],
+      "description": "A private villa with an infinity pool overlooking the hills. Ideal for families and groups.",
+      "available": true
+    },
+    {
+      "id": 4,
+      "name": "Cloud Nine Family Suite",
+      "type": "Suite",
+      "location": "Chinnakanal, Munnar",
+      "price": 7800,
+      "maxGuests": 4,
+      "rating": 4.7,
+      "image": "/images/stays/cloud-nine-suite.jpg",
+      "amenities": [
+        "Lake View",
+        "Breakfast",
+        "Free WiFi",
+        "Heater"
+      ],
+      "description": "A spacious two-bedroom suite with views of Anayirangal lake. Great for families.",
+      "available": true
+    },
+    {
+      "id": 5,
+      "name": "Cardamom Hill Cottage",
+      "type": "Cottage",
+      "location": "Anachal, Munnar",
+      "price": 5200,
+      "maxGuests": 3,
+      "rating": 4.5,
+      "image": "/images/stays/cardamom-hill-cottage.jpg",
+      "amenities": [
+        "Plantation Walk",
+        "Breakfast",
+        "Parking"
+      ],
+      "description": "A stone cottage surrounded by cardamom plantations, with guided plantation walks.",
+      "available": true
+    },
+    {
+      "id": 6,
+      "name": "Budget Backpacker Room",
+      "type": "Room",
+      "location": "Munnar Town",
+      "price": 1800,
+      "maxGuests": 2,
+      "rating": 4.1,
+      "image": "/images/stays/backpacker-room.jpg",
+      "amenities": [
+        "Free WiFi",
+        "Hot Water"
+      ],
+      "description": "Clean, simple and close to Munnar town. Best for solo travellers and backpackers.",
+      "available": false
+    },
+    {
+      "name": "Kolukkumalai Sunrise Camp",
+      "type": "Tent",
+      "location": "Kolukkumalai, Suryanelli",
+      "price": 3800,
+      "maxGuests": 2,
+      "rating": 4.7,
+      "image": "/images/stays/kolukkumalai-sunrise-camp.jpg",
+      "amenities": [
+        "Sunrise View",
+        "Campfire",
+        "Dinner Included",
+        "Jeep Pickup",
+        "Shared Washroom"
+      ],
+      "description": "Two-person tents on a ridge above the Kolukkumalai tea estate. The jeep leaves Suryanelli at 4 am, so you are on top before the sun comes up.",
+      "available": true,
+      "id": 7
+    },
+    {
+      "name": "Pine Ridge A-Frame",
+      "type": "Cottage",
+      "location": "Pallivasal, Munnar",
+      "price": 6200,
+      "maxGuests": 3,
+      "rating": 4.6,
+      "image": "/images/stays/pine-ridge-a-frame.jpg",
+      "amenities": [
+        "Forest View",
+        "Fireplace",
+        "Kitchenette",
+        "Free WiFi",
+        "Parking"
+      ],
+      "description": "A small wooden A-frame under tall trees, a short drive from the Attukad waterfalls. Fairy lights on the porch and a fireplace inside for the cold nights.",
+      "available": true,
+      "id": 8
+    },
+    {
+      "name": "Rajamala View Rooms",
+      "type": "Room",
+      "location": "Rajamala Road, Munnar",
+      "price": 2900,
+      "maxGuests": 2,
+      "rating": 4.2,
+      "image": "/images/stays/rajamala-view-rooms.jpg",
+      "amenities": [
+        "Mountain View",
+        "Free WiFi",
+        "Hot Water",
+        "Parking"
+      ],
+      "description": "Simple, clean rooms on the road to Eravikulam National Park. Handy for an early start to see the Nilgiri tahr.",
+      "available": true,
+      "id": 9
+    },
+    {
+      "name": "Kundala Lakeside Cottage",
+      "type": "Cottage",
+      "location": "Kundala, Munnar",
+      "price": 5600,
+      "maxGuests": 4,
+      "rating": 4.5,
+      "image": "/images/stays/kundala-lakeside-cottage.jpg",
+      "amenities": [
+        "Lake View",
+        "Breakfast",
+        "Bonfire",
+        "Parking"
+      ],
+      "description": "A red-roofed cottage on a grassy slope, a short walk from Kundala lake. Room for four and a bonfire in the evening.",
+      "available": true,
+      "id": 10
+    },
+    {
+      "name": "Old Munnar Heritage Bungalow",
+      "type": "Villa",
+      "location": "Old Munnar",
+      "price": 14500,
+      "maxGuests": 8,
+      "rating": 4.8,
+      "image": "/images/stays/old-munnar-bungalow.jpg",
+      "amenities": [
+        "Garden",
+        "Fireplace",
+        "Cook on Request",
+        "Free WiFi",
+        "Parking"
+      ],
+      "description": "A planter's bungalow with a long verandah, wooden floors and a big garden. Sleeps eight, so it suits two families travelling together.",
+      "available": true,
+      "id": 11
+    },
+    {
+      "name": "Vattavada Farm Homestay",
+      "type": "Homestay",
+      "location": "Vattavada",
+      "price": 2400,
+      "maxGuests": 3,
+      "rating": 4.6,
+      "image": "/images/stays/vattavada-farm-homestay.jpg",
+      "amenities": [
+        "Farm Visit",
+        "Home Food",
+        "Mountain View",
+        "Hot Water"
+      ],
+      "description": "Stay with a farming family among terraced fields of carrots, garlic and strawberries. All meals are cooked in the house.",
+      "available": true,
+      "id": 12
+    },
+    {
+      "name": "Marayoor Sandalwood Retreat",
+      "type": "Cottage",
+      "location": "Marayoor",
+      "price": 4800,
+      "maxGuests": 2,
+      "rating": 4.3,
+      "image": "/images/stays/marayoor-sandalwood-retreat.jpg",
+      "amenities": [
+        "Forest View",
+        "Breakfast",
+        "Guided Walk",
+        "Parking"
+      ],
+      "description": "Log cottages at the edge of the sandalwood forest. Ask the host to show you the old dolmens and a jaggery unit nearby.",
+      "available": true,
+      "id": 13
+    },
+    {
+      "name": "Kanthalloor Orchard Stay",
+      "type": "Homestay",
+      "location": "Kanthalloor",
+      "price": 3100,
+      "maxGuests": 4,
+      "rating": 4.4,
+      "image": "/images/stays/kanthalloor-orchard-stay.jpg",
+      "amenities": [
+        "Orchard",
+        "Home Food",
+        "Garden",
+        "Free WiFi"
+      ],
+      "description": "A family home in the middle of a fruit orchard. Plums and passion fruit in season, and fresh juice with breakfast.",
+      "available": false,
+      "id": 14
+    },
+    {
+      "name": "Mattupetty Road Rooms",
+      "type": "Room",
+      "location": "Mattupetty Road, Munnar",
+      "price": 3600,
+      "maxGuests": 2,
+      "rating": 4.1,
+      "image": "/images/stays/mattupetty-road-rooms.jpg",
+      "amenities": [
+        "Breakfast",
+        "Hot Water",
+        "Parking",
+        "Free WiFi"
+      ],
+      "description": "Bright rooms on the Mattupetty road. Leave early and you will have the dam and Echo Point almost to yourself.",
+      "available": true,
+      "id": 15
+    },
+    {
+      "name": "Devikulam Garden Suite",
+      "type": "Suite",
+      "location": "Devikulam",
+      "price": 8400,
+      "maxGuests": 4,
+      "rating": 4.6,
+      "image": "/images/stays/devikulam-garden-suite.jpg",
+      "amenities": [
+        "Garden View",
+        "Bathtub",
+        "Breakfast",
+        "Room Heater",
+        "Free WiFi"
+      ],
+      "description": "A two-room suite with a sitting room and a deep bathtub, close to Sita Devi lake. A good pick for families.",
+      "available": true,
+      "id": 16
+    },
+    {
+      "name": "Lockhart Gap Glass Villa",
+      "type": "Villa",
+      "location": "Lockhart Gap, Munnar",
+      "price": 14800,
+      "maxGuests": 4,
+      "rating": 4.9,
+      "image": "/images/stays/lockhart-gap-glass-villa.jpg",
+      "amenities": [
+        "Valley View",
+        "Private Deck",
+        "Breakfast",
+        "Room Heater",
+        "Free WiFi"
+      ],
+      "description": "Floor-to-ceiling glass facing the Lockhart Gap. On a clear morning the clouds sit below you in the valley.",
+      "available": true,
+      "id": 17
+    },
+    {
+      "name": "Anachal Spice Garden Villa",
+      "type": "Villa",
+      "location": "Anachal",
+      "price": 11200,
+      "maxGuests": 6,
+      "rating": 4.7,
+      "image": "/images/stays/anachal-spice-garden-villa.jpg",
+      "amenities": [
+        "Private Pool",
+        "Spice Garden",
+        "Breakfast",
+        "Free WiFi",
+        "Parking"
+      ],
+      "description": "A white villa with its own pool, set in a cardamom and pepper garden. The caretaker will happily walk you round the spices.",
+      "available": true,
+      "id": 18
+    },
+    {
+      "name": "Chinnakanal Lake Resort",
+      "type": "Suite",
+      "location": "Chinnakanal, Munnar",
+      "price": 9800,
+      "maxGuests": 3,
+      "rating": 4.5,
+      "image": "/images/stays/chinnakanal-lake-resort.jpg",
+      "amenities": [
+        "Lake View",
+        "Pool",
+        "Spa",
+        "Restaurant",
+        "Free WiFi"
+      ],
+      "description": "A small resort above the Anayirangal reservoir, with a pool, a spa and suites looking over the water.",
+      "available": true,
+      "id": 19
+    },
+    {
+      "name": "Top Station Cliff Rooms",
+      "type": "Room",
+      "location": "Top Station",
+      "price": 4200,
+      "maxGuests": 2,
+      "rating": 4.4,
+      "image": "/images/stays/top-station-cliff-rooms.jpg",
+      "amenities": [
+        "Valley View",
+        "Balcony",
+        "Breakfast",
+        "Hot Water"
+      ],
+      "description": "Rooms right at the edge of Top Station, where the hills drop away into Tamil Nadu. The balcony is the reason to book.",
+      "available": true,
+      "id": 20
+    },
+    {
+      "name": "Munnar Town Central Hotel",
+      "type": "Room",
+      "location": "Munnar Town",
+      "price": 2600,
+      "maxGuests": 3,
+      "rating": 4,
+      "image": "/images/stays/munnar-town-central-hotel.jpg",
+      "amenities": [
+        "Free WiFi",
+        "Restaurant",
+        "Hot Water",
+        "Parking"
+      ],
+      "description": "A plain, friendly hotel near the main bazaar and the bus stand. Good for one night before heading further into the hills.",
+      "available": true,
+      "id": 21
+    },
+    {
+      "name": "Nallathanni Planters Room",
+      "type": "Room",
+      "location": "Nallathanni, Munnar",
+      "price": 3400,
+      "maxGuests": 2,
+      "rating": 4.3,
+      "image": "/images/stays/nallathanni-planters-room.jpg",
+      "amenities": [
+        "Estate View",
+        "Breakfast",
+        "Hot Water",
+        "Free WiFi"
+      ],
+      "description": "Warm wooden rooms with a garden outside, a short walk from the tea museum at Nallathanni.",
+      "available": true,
+      "id": 22
+    },
+    {
+      "name": "Bison Valley Forest Camp",
+      "type": "Tent",
+      "location": "Bison Valley",
+      "price": 3200,
+      "maxGuests": 2,
+      "rating": 4.4,
+      "image": "/images/stays/bison-valley-forest-camp.jpg",
+      "amenities": [
+        "Forest View",
+        "Campfire",
+        "Dinner Included",
+        "Shared Washroom"
+      ],
+      "description": "Canvas tents under the trees, with a campfire and dinner cooked on the spot. Expect birdsong at five and almost no phone signal.",
+      "available": true,
+      "id": 23
+    },
+    {
+      "name": "Kallar Riverside Lodge",
+      "type": "Cottage",
+      "location": "Kallar, Munnar",
+      "price": 5200,
+      "maxGuests": 4,
+      "rating": 4.2,
+      "image": "/images/stays/kallar-riverside-lodge.jpg",
+      "amenities": [
+        "River View",
+        "Pool",
+        "Breakfast",
+        "Parking"
+      ],
+      "description": "A timber lodge with a pool near the Kallar river, on the way up from Kochi. A good place to stop before the last climb into Munnar.",
+      "available": true,
+      "id": 24
+    },
+    {
+      "name": "Suryanelli Trekkers Lodge",
+      "type": "Hut",
+      "location": "Suryanelli",
+      "price": 1200,
+      "maxGuests": 4,
+      "rating": 4.1,
+      "image": "/images/stays/suryanelli-trekkers-lodge.jpg",
+      "amenities": [
+        "Shared Kitchen",
+        "Bonfire",
+        "Hot Water",
+        "Lockers"
+      ],
+      "description": "Bunk beds and a bonfire for people heading up Kolukkumalai or the Meesapulimala trek. Cheap, warm and friendly.",
+      "available": true,
+      "id": 25
+    },
+    {
+      "name": "Chokramudi Spa Resort",
+      "type": "Suite",
+      "location": "Gap Road, Munnar",
+      "price": 13200,
+      "maxGuests": 2,
+      "rating": 4.8,
+      "image": "/images/stays/chokramudi-spa-resort.jpg",
+      "amenities": [
+        "Indoor Pool",
+        "Spa",
+        "Mountain View",
+        "Restaurant",
+        "Room Heater"
+      ],
+      "description": "A quiet resort below Chokramudi peak with a heated indoor pool and an Ayurveda spa. Built for couples who want to slow down.",
+      "available": true,
+      "id": 26
+    }
+  ],
+  "bookings": [
+    {
+      "id": 1,
+      "roomId": 1,
+      "roomName": "Mist Valley Deluxe Room",
+      "userId": 2,
+      "guestName": "Test User",
+      "phone": "9111111111",
+      "checkIn": "2026-12-24",
+      "checkOut": "2026-12-26",
+      "guests": 2,
+      "nights": 2,
+      "totalPrice": 9000,
+      "status": "Confirmed",
+      "createdAt": "2026-11-20T10:00:00.000Z"
+    }
+  ],
+  "reviews": [
+    {
+      "id": 1,
+      "roomId": 1,
+      "userId": 2,
+      "userName": "Test User",
+      "rating": 5,
+      "comment": "Amazing view from the balcony. Staff were very friendly!",
+      "date": "2026-11-10"
+    },
+    {
+      "id": 2,
+      "roomId": 3,
+      "userId": 2,
+      "userName": "Test User",
+      "rating": 5,
+      "comment": "The infinity pool is worth every rupee.",
+      "date": "2026-11-12"
+    }
+  ]
+}

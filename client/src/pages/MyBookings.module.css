@@ -1,0 +1,111 @@
+/* CSS Module for the My Bookings page */
+
+/* title on the left, Print button on the right */
+.head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+/* Grid: two booking cards per row */
+.list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  padding: 1.75rem;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.cardHead {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.room {
+  font-size: 1.3125rem;
+}
+
+/* Grid inside the card: label/value pairs in two columns */
+.details {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem 1.5rem;
+  margin: 1.5rem 0;
+}
+
+.details dt {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.details dd {
+  font-size: 0.9375rem;
+}
+
+/* margin-top: auto pushes the footer to the bottom of the card */
+.cardFoot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-top: auto;
+  padding-top: 1rem;
+  border-top: 1px solid var(--divider);
+}
+
+.total {
+  font-size: 1.0625rem;
+  font-weight: 600;
+}
+
+/* Child combinator: the booking number next to the price is not bold */
+.total > span {
+  font-weight: 400;
+}
+
+/* empty state is centred, unlike the rest of the page */
+.empty {
+  padding: 4rem 1.5rem;
+  text-align: center;
+  background-color: var(--alt);
+  border-radius: var(--radius);
+}
+
+/* Tablet and mobile (up to 768px): one card per row */
+@media (max-width: 768px) {
+  .list {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Mobile: up to 480px */
+@media (max-width: 480px) {
+  .card {
+    padding: 1.25rem;
+  }
+  .empty {
+    padding: 3rem 1.25rem;
+  }
+}
+
+/* Print: white cards with a thin border so they show on paper */
+@media print {
+  .card {
+    border: 1px solid #d2d2d7;
+    break-inside: avoid;
+  }
+}

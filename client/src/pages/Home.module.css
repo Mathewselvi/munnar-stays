@@ -1,0 +1,432 @@
+/* CSS Module for the Home page (class names are local to Home.jsx) */
+
+/* ---------- Hero ---------- */
+
+/* Position relative: the photo, the dark layer and the text are stacked inside.
+   Flexbox pushes the text to the bottom. vh height, capped in px. */
+.hero {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  height: 84vh;
+  min-height: 520px;
+  max-height: 760px;
+  overflow: hidden;
+  color: #ffffff;
+}
+
+/* Position absolute: photo fills the whole hero */
+.heroImage {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 40%;
+}
+
+/* RGBA layer over the photo so white text is easy to read */
+.heroShade {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background-color: var(--photo-shade);
+}
+
+/* z-index keeps the text above the photo and the dark layer */
+.heroContent {
+  position: relative;
+  z-index: 1;
+  padding-bottom: 4.5rem;
+}
+
+.heroPlace {
+  margin-bottom: 0.75rem;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.heroText {
+  max-width: 32rem;
+  margin-top: 1rem;
+  font-size: 1.25rem;
+  line-height: 1.45;
+  opacity: 0.92;
+}
+
+/* Flexbox: button and link side by side */
+.heroActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.heroLink {
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.heroLink:hover {
+  color: #ffffff;
+}
+
+.heroCaption {
+  position: absolute;
+  right: 1.5rem;
+  bottom: 1.25rem;
+  z-index: 1;
+  font-size: 0.75rem;
+  font-style: italic;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+/* ---------- Bento grid of featured stays ---------- */
+
+/* Grid: 2 columns in fr units and 2 fixed rows */
+.bento {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  grid-template-rows: 290px 290px;
+  gap: 2rem 1.75rem;
+}
+
+/* grid-row: the top rated stay takes both rows on the left */
+.bigTile {
+  grid-row: 1 / 3;
+}
+
+/* Flex column: photo grows to fill the tile, text sits under it */
+.tile {
+  display: flex;
+  flex-direction: column;
+  color: var(--text);
+}
+
+.tile:hover {
+  color: var(--text);
+  text-decoration: none;
+}
+
+/* Position relative: the type label is placed on the photo */
+.tilePhoto {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  border-radius: var(--radius);
+  transition: box-shadow 0.3s ease;
+}
+
+.tilePhoto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+/* Descendant combinator: hovering the tile zooms the photo a little */
+.tile:hover .tilePhoto {
+  box-shadow: var(--shadow-hover);
+}
+
+.tile:hover .tilePhoto img {
+  transform: scale(1.03);
+}
+
+.tileType {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  padding: 0.2rem 0.7rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #1c211e;
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: var(--round);
+}
+
+/* name on the left, price on the right */
+.tileText {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 0.875rem;
+}
+
+.tileName {
+  font-size: 1.1875rem;
+}
+
+.bigTile .tileName {
+  font-size: 1.5rem;
+}
+
+.tileMeta {
+  margin-top: 0.25rem;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+.star {
+  color: var(--star);
+}
+
+.tilePrice {
+  font-size: 1rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.tilePrice span {
+  font-size: 0.875rem;
+  font-weight: 400;
+  color: var(--text-muted);
+}
+
+/* ---------- Night section (photo + story) ---------- */
+
+/* Grid: photo column a little narrower than the text column */
+.story {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  align-items: center;
+  gap: 4.5rem;
+}
+
+.storyImage {
+  width: 100%;
+  height: 460px;
+  object-fit: cover;
+  border-radius: var(--radius);
+}
+
+.storyCaption {
+  margin-top: 0.625rem;
+  font-size: 0.8125rem;
+  font-style: italic;
+  color: var(--night-muted);
+}
+
+.storyText {
+  margin-top: 1.25rem;
+  font-size: 1.1875rem;
+  line-height: 1.55;
+  color: var(--night-muted);
+}
+
+/* "Good to know" list: label left, answer right, thin lines between */
+.facts {
+  margin-top: 2rem;
+}
+
+.facts div {
+  display: flex;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 0.875rem 0;
+  border-top: 1px solid var(--night-line);
+}
+
+.facts dt {
+  font-weight: 600;
+}
+
+.facts dd {
+  text-align: right;
+  color: var(--night-muted);
+}
+
+/* ---------- Why book with us ---------- */
+
+/* Flexbox: three points in a row */
+.whyList {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 2.5rem;
+  margin-top: 2.5rem;
+}
+
+/* a short accent line on top of each point instead of an icon */
+.whyItem {
+  flex: 1;
+  padding-top: 1.25rem;
+  border-top: 2px solid var(--accent);
+}
+
+.whyTitle {
+  margin-bottom: 0.5rem;
+  font-size: 1.25rem;
+}
+
+.whyText {
+  color: var(--text-muted);
+}
+
+/* ---------- Closing photo band ---------- */
+
+.cta {
+  position: relative;
+  padding: 7rem 0;
+  overflow: hidden;
+  text-align: center;
+  color: #ffffff;
+}
+
+.ctaImage {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.ctaShade {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  background-color: rgba(12, 20, 16, 0.45);
+}
+
+.ctaContent {
+  position: relative;
+  z-index: 1;
+}
+
+.ctaText {
+  max-width: 34rem;
+  margin: 1rem auto 2rem;
+  font-size: 1.1875rem;
+  opacity: 0.92;
+}
+
+/* ---------- Media queries ---------- */
+
+/* Laptop: 769px - 1024px */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .bento {
+    grid-template-rows: 250px 250px;
+  }
+  .story {
+    gap: 3rem;
+  }
+  .storyImage {
+    height: 400px;
+  }
+}
+
+/* Tablet: 481px - 768px - grids become one column */
+@media (min-width: 481px) and (max-width: 768px) {
+  .hero {
+    height: 72vh;
+    min-height: 460px;
+    max-height: 620px;
+  }
+  .heroContent {
+    padding-bottom: 3.5rem;
+  }
+  .bento {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+  }
+  .bigTile {
+    grid-row: auto;
+  }
+  .tilePhoto {
+    flex: none;
+    height: 300px;
+  }
+  .story {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+  .storyImage {
+    height: 340px;
+  }
+  /* in a column, flex: 1 would act on height, so switch it off */
+  .whyList {
+    flex-direction: column;
+    gap: 1.75rem;
+  }
+  .whyItem {
+    flex: none;
+  }
+  .cta {
+    padding: 5rem 0;
+  }
+}
+
+/* Mobile: up to 480px */
+@media (max-width: 480px) {
+  .hero {
+    height: 78vh;
+    min-height: 460px;
+    max-height: 600px;
+  }
+  .heroContent {
+    padding-bottom: 3rem;
+  }
+  .heroText {
+    font-size: 1.0625rem;
+  }
+  .heroActions {
+    gap: 1.25rem;
+    margin-top: 1.5rem;
+  }
+  .heroCaption {
+    display: none;
+  }
+  .bento {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    gap: 1.75rem;
+  }
+  .bigTile {
+    grid-row: auto;
+  }
+  .tilePhoto {
+    flex: none;
+    height: 230px;
+  }
+  .tileName,
+  .bigTile .tileName {
+    font-size: 1.125rem;
+  }
+  .story {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  .storyImage {
+    height: 260px;
+  }
+  .storyText {
+    font-size: 1.0625rem;
+  }
+  .facts dd {
+    max-width: 55%;
+  }
+  .whyList {
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-top: 1.75rem;
+  }
+  .whyItem {
+    flex: none;
+  }
+  .cta {
+    padding: 4.5rem 0;
+  }
+  .ctaText {
+    font-size: 1.0625rem;
+  }
+}

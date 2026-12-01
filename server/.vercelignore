@@ -1,0 +1,3 @@
+# not needed online: the Vercel API starts from seed.json
+db.json
+node_modules
