@@ -25,6 +25,7 @@ const FilterPanel = ({ filters, onChange, onReset, types }) => {
             id="search"
             ref={searchRef}
             name="search"
+            autoComplete="off"
             className={`field-input ${styles.round}`}
             placeholder="Stay name or area, e.g. Chinnakanal"
             value={filters.search}

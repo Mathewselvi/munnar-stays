@@ -53,10 +53,11 @@ const Register = () => {
     }
   };
 
-  const field = (name, label, type = "text") => (
+  // autoComplete tells the browser what to fill in (name, email, new password...)
+  const field = (name, label, type = "text", autoComplete = "off") => (
     <div className="mb-3">
       <label htmlFor={name} className="field-label">{label}</label>
-      <input id={name} type={type} name={name} className={`field-input ${errors[name] ? "is-invalid" : ""}`} value={form[name]} onChange={handleChange} />
+      <input id={name} type={type} name={name} autoComplete={autoComplete} className={`field-input ${errors[name] ? "is-invalid" : ""}`} value={form[name]} onChange={handleChange} />
       <div className="field-error">{errors[name]}</div>
     </div>
   );
@@ -73,11 +74,11 @@ const Register = () => {
           <h1 className={styles.title}>Create your account</h1>
           <p className={styles.lead}>You need one to book a stay. It takes a minute.</p>
           <form onSubmit={handleSubmit} noValidate>
-            {field("name", "Full name")}
-            {field("email", "Email", "email")}
-            {field("phone", "Mobile number", "tel")}
-            {field("password", "Password", "password")}
-            {field("confirm", "Confirm password", "password")}
+            {field("name", "Full name", "text", "name")}
+            {field("email", "Email", "email", "email")}
+            {field("phone", "Mobile number", "tel", "tel")}
+            {field("password", "Password", "password", "new-password")}
+            {field("confirm", "Confirm password", "password", "new-password")}
             <button type="submit" className="pill-btn full mt-2" disabled={loading}>{loading ? "Creating..." : "Register"}</button>
           </form>
           <p className={styles.switch}>

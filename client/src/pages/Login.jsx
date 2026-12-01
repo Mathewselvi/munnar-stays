@@ -52,11 +52,11 @@ const Login = () => {
           <form onSubmit={handleSubmit}>
             <div className="mb-3">
               <label htmlFor="email" className="field-label">Email</label>
-              <input id="email" type="email" name="email" className="field-input" value={form.email} onChange={handleChange} />
+              <input id="email" type="email" name="email" autoComplete="email" className="field-input" value={form.email} onChange={handleChange} />
             </div>
             <div className="mb-4">
               <label htmlFor="password" className="field-label">Password</label>
-              <input id="password" type="password" name="password" className="field-input" value={form.password} onChange={handleChange} />
+              <input id="password" type="password" name="password" autoComplete="current-password" className="field-input" value={form.password} onChange={handleChange} />
             </div>
             <button type="submit" className="pill-btn full" disabled={loading}>{loading ? "Logging in..." : "Login"}</button>
           </form>

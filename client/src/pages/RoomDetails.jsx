@@ -240,33 +240,33 @@ const RoomDetails = () => {
                 <div className="row g-3">
                   <div className="col-6">
                     <label htmlFor="checkIn" className="field-label">Check-in</label>
-                    <input id="checkIn" type="date" name="checkIn" min={todayString()} className={`field-input ${formErrors.checkIn ? "is-invalid" : ""}`} value={form.checkIn} onChange={handleChange} />
+                    <input id="checkIn" type="date" name="checkIn" autoComplete="off" min={todayString()} className={`field-input ${formErrors.checkIn ? "is-invalid" : ""}`} value={form.checkIn} onChange={handleChange} />
                     <div className="field-error">{formErrors.checkIn}</div>
                   </div>
                   <div className="col-6">
                     <label htmlFor="checkOut" className="field-label">Check-out</label>
-                    <input id="checkOut" type="date" name="checkOut" min={form.checkIn || todayString()} className={`field-input ${formErrors.checkOut ? "is-invalid" : ""}`} value={form.checkOut} onChange={handleChange} />
+                    <input id="checkOut" type="date" name="checkOut" autoComplete="off" min={form.checkIn || todayString()} className={`field-input ${formErrors.checkOut ? "is-invalid" : ""}`} value={form.checkOut} onChange={handleChange} />
                     <div className="field-error">{formErrors.checkOut}</div>
                   </div>
                   <div className="col-4">
                     <label htmlFor="guests" className="field-label">Guests</label>
-                    <input id="guests" type="number" name="guests" min="1" max={room.maxGuests} className={`field-input ${formErrors.guests ? "is-invalid" : ""}`} value={form.guests} onChange={handleChange} />
+                    <input id="guests" type="number" name="guests" autoComplete="off" min="1" max={room.maxGuests} className={`field-input ${formErrors.guests ? "is-invalid" : ""}`} value={form.guests} onChange={handleChange} />
                     <div className="field-error">{formErrors.guests}</div>
                   </div>
                   <div className="col-8">
                     <label htmlFor="guestName" className="field-label">Full name</label>
-                    <input id="guestName" name="guestName" className={`field-input ${formErrors.guestName ? "is-invalid" : ""}`} value={form.guestName} onChange={handleChange} />
+                    <input id="guestName" name="guestName" autoComplete="name" className={`field-input ${formErrors.guestName ? "is-invalid" : ""}`} value={form.guestName} onChange={handleChange} />
                     <div className="field-error">{formErrors.guestName}</div>
                   </div>
                   <div className="col-12">
                     <label htmlFor="phone" className="field-label">Mobile number</label>
-                    <input id="phone" name="phone" maxLength="10" className={`field-input ${formErrors.phone ? "is-invalid" : ""}`} value={form.phone} onChange={handleChange} />
+                    <input id="phone" type="tel" name="phone" autoComplete="tel" maxLength="10" className={`field-input ${formErrors.phone ? "is-invalid" : ""}`} value={form.phone} onChange={handleChange} />
                     <div className="field-error">{formErrors.phone}</div>
                   </div>
                   <div className="col-12">
                     <label htmlFor="coupon" className="field-label">Coupon (try MUNNAR10)</label>
                     <div className={styles.couponRow}>
-                      <input id="coupon" ref={couponRef} className="field-input" placeholder="Enter code" />
+                      <input id="coupon" ref={couponRef} autoComplete="off" className="field-input" placeholder="Enter code" />
                       <button type="button" className="pill-btn light compact" onClick={applyCoupon}>Apply</button>
                     </div>
                   </div>

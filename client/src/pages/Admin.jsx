@@ -259,11 +259,11 @@ const Admin = () => {
             <div className="row g-3">
               <div className="col-md-6">
                 <label htmlFor="room-name" className="field-label">Room name *</label>
-                <input id="room-name" name="name" className="field-input" placeholder="e.g. Misty Ridge Cottage" value={roomForm.name} onChange={handleRoomChange} />
+                <input id="room-name" name="name" autoComplete="off" className="field-input" placeholder="e.g. Misty Ridge Cottage" value={roomForm.name} onChange={handleRoomChange} />
               </div>
               <div className="col-md-6">
                 <label htmlFor="room-location" className="field-label">Location *</label>
-                <input id="room-location" name="location" className="field-input" placeholder="e.g. Pothamedu, Munnar" value={roomForm.location} onChange={handleRoomChange} />
+                <input id="room-location" name="location" autoComplete="off" className="field-input" placeholder="e.g. Pothamedu, Munnar" value={roomForm.location} onChange={handleRoomChange} />
               </div>
               <div className="col-6 col-md-3">
                 <label htmlFor="room-type" className="field-label">Type</label>
